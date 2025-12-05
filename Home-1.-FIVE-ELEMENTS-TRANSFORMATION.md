@@ -1,4 +1,4 @@
-Excellent. Translating the Wu Xing into a modular, algorithmic "kernel" transforms this ancient wisdom into a dynamic system model that can power applications across domains—from AI to game design, healthcare to project management.
+Translating the Wu Xing into a modular, algorithmic "kernel" transforms this ancient wisdom into a dynamic system model that can power applications across domains—from AI to game design, healthcare to project management.
 
 Here is the conceptual blueprint for a Wu Xing Engine, presented as a system architecture.
 
